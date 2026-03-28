@@ -1,0 +1,8 @@
+{
+  "name": "chess-master",
+  "private": true,
+  "workspaces": [
+    "chess-master-frontend",
+    "chess-master-backend"
+  ]
+}
